@@ -32,4 +32,4 @@
 
 8. Prototype
 
-![PROTOTYPE.png](PROTOTYPE.png)
+![PROTOTYPE.png](https://github.com/victorhdcoelho/projetoDjango/blob/master/PROTOTYPE.png)
