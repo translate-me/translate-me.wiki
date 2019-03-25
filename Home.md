@@ -1,1 +1,2 @@
-Welcome to the traducao wiki!
+# Ideias Iniciais
+[crawler](crawler.md)
