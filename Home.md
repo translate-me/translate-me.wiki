@@ -1,3 +1,3 @@
 # Ideias Iniciais
-[crawler](crawler)
+[crawler](crawler)   
 [Rich Pictures](richPictures)
