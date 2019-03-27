@@ -29,7 +29,7 @@
 7. Critérios de Qualidade
 8. Requisitos     
 9. Documentação Adicional  
-10. [Referências](#Referencias)
+10. [Referências](#Referências)
 
 ## Referências
 <!-- Para entender melhor como preencher vejam esse link com um template -->
